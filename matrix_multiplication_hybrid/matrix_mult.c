@@ -3,16 +3,7 @@
  * @brief Multiplicación de matrices grandes utilizando un enfoque híbrido MPI + OpenMP.
  *
  * Asignatura: Programación Paralela y Distribuida
- *
- * Funcionamiento:
- * 1. El proceso raíz (Rank 0) inicializa dos matrices cuadradas A y B de tamaño N x N.
- * 2. Se divide la matriz A por filas (bloques) y se distribuye a todos los procesos mediante MPI_Scatter.
- * 3. Se transmite la matriz B completa a todos los procesos mediante MPI_Bcast.
- * 4. Cada proceso calcula su porción de la matriz C (sub_C = sub_A * B).
- *    Esta multiplicación se paraleliza de forma interna utilizando OpenMP con múltiples hilos.
- * 5. Se recolectan los resultados parciales en el proceso raíz mediante MPI_Gather.
- * 6. El proceso raíz opcionalmente verifica los resultados y reporta el tiempo transcurrido.
- */
+ * Yahiris Enc. 24-1045**/
 
 #include <stdio.h>
 #include <stdlib.h>
